@@ -1,0 +1,9 @@
+task,transform,CV score,parameters
+classification,raw,0.8889234835433228,"{'model__learning_rate': 0.15, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+classification,scaled,0.8889234835433228,"{'model__learning_rate': 0.15, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+classification,engineered,0.9057740159485883,"{'model__learning_rate': 0.15, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+classification,both,0.9057740159485883,"{'model__learning_rate': 0.15, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+regression,raw,-2.7678782306488707,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+regression,scaled,-2.7678782306488707,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+regression,engineered,-2.7801151334824374,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"
+regression,both,-2.7801151334824374,"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__min_samples_leaf': 5, 'model__n_estimators': 60}"

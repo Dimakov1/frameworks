@@ -1,0 +1,9 @@
+task,transform,CV score,parameters
+classification,raw,0.5251035114048812,{'model__C': 1}
+classification,scaled,0.5251035114048812,{'model__C': 10}
+classification,engineered,0.5756136867247978,{'model__C': 10}
+classification,both,0.5756136867247978,{'model__C': 10}
+regression,raw,-2.779926264859139,{}
+regression,scaled,-2.779926264859139,{}
+regression,engineered,-2.7889532200946356,{}
+regression,both,-2.7889532200946356,{}

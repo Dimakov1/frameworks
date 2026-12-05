@@ -1,0 +1,9 @@
+task,transform,CV score,parameters
+classification,raw,0.8486115491363612,"{'model__max_depth': 8, 'model__max_features': 1.0, 'model__min_samples_leaf': 3}"
+classification,scaled,0.8486115491363612,"{'model__max_depth': 8, 'model__max_features': 1.0, 'model__min_samples_leaf': 3}"
+classification,engineered,0.8297932226503656,"{'model__max_depth': 8, 'model__max_features': 1.0, 'model__min_samples_leaf': 3}"
+classification,both,0.8297932226503656,"{'model__max_depth': 8, 'model__max_features': 1.0, 'model__min_samples_leaf': 3}"
+regression,raw,-2.7722852426885667,"{'model__max_depth': 4, 'model__max_features': 1.0, 'model__min_samples_leaf': 10}"
+regression,scaled,-2.7722852426885667,"{'model__max_depth': 4, 'model__max_features': 1.0, 'model__min_samples_leaf': 10}"
+regression,engineered,-2.7649287351852023,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 3}"
+regression,both,-2.7649287351852023,"{'model__max_depth': 8, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 3}"

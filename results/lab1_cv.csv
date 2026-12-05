@@ -1,0 +1,9 @@
+task,transform,CV score,parameters
+classification,raw,0.7176775499154576,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+classification,scaled,0.6125531491432811,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+classification,engineered,0.7126493308671527,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+classification,both,0.6424803392545329,"{'model__n_neighbors': 3, 'model__weights': 'distance'}"
+regression,raw,-2.7864255559907734,"{'model__n_neighbors': 25, 'model__weights': 'uniform'}"
+regression,scaled,-2.8510502706604655,"{'model__n_neighbors': 25, 'model__weights': 'uniform'}"
+regression,engineered,-2.783703823763794,"{'model__n_neighbors': 25, 'model__weights': 'uniform'}"
+regression,both,-2.8166725946336144,"{'model__n_neighbors': 25, 'model__weights': 'uniform'}"
